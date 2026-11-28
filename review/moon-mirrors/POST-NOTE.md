@@ -20,3 +20,6 @@ Description: Apollo 11 left a panel of 100 corner-cube reflectors on the Moon in
 Tags: mirrors on the moon, lunar laser ranging, is the moon moving away, apollo 11 reflector, corner cube, retroreflector
 
 v2 2026-11-28: real photos added (NASA, public domain: as11-40-5948 Apollo 11 July 1969; as11-40-5942 carrying the mirror panel; Goddard e001957 laser ranging station 2010; as11-37-5551 the mirror panel), film grain; 67.6 s, 12.7 MB, -16.4 LUFS. Status still waiting for the owner OK.
+
+## v2 (2026-11-28)
+Video replaced with v2: real Apollo 11 photos (NASA, public domain) + 3D look (lighting, depth, camera moves). Same script and voice. Caption unchanged.
