@@ -20,3 +20,6 @@ Description: Webb's tennis-court-sized sunshield is five Kapton layers (0.05 mm 
 Tags: james webb telescope sunshield, how webb stays cold, jwst sunshield, space telescope, kapton, infrared telescope
 
 v2 2026-11-28: real photos added (all NASA, US-government public domain: sunshield test layers GSFC_20171208_Archive_e000964; Webb gold mirror, centre-of-curvature test GSFC_20171208_Archive_e000079; full-size test sunshield GSFC_20171208_Archive_e001023; launch 25 Dec 2021 NHQ202112250006, photo NASA/Chris Gunn), film grain; status still waiting for the owner's OK.
+
+## v2 (2026-11-28)
+Video replaced with v2: real NASA photos (public domain) + 3D look (lighting, depth, camera moves). Same script and voice. Caption unchanged.
