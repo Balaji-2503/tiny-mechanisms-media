@@ -18,3 +18,6 @@ Pinned comment (owner pins by hand): "Did you know about the 300 MJ catch? 👇"
 Title: Fusion Ignition Explained: More Energy Out Than In (With a Big Catch)
 Description: At the National Ignition Facility, 192 lasers make X-rays that implode a peppercorn-sized fuel capsule. On 5 Dec 2022, 2.05 MJ of laser light produced 3.15 MJ of fusion energy, and it has been repeated 12 times (record 8.6 MJ). The catch: running the lasers took about 300 MJ from the grid. #shorts #fusion #physics
 Tags: fusion ignition explained, nuclear fusion, national ignition facility, fusion energy, nif ignition, laser fusion
+
+## v2 (2026-11-28)
+Video replaced with v2: real NIF photos + 3D look (lighting, depth, camera moves). Same script and voice. ADD THIS CREDIT LINE to the caption (licence requires it): "Photos: Lawrence Livermore National Security, CC BY-SA 3.0".

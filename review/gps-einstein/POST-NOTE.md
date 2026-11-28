@@ -18,3 +18,6 @@ Pinned comment (owner pins by hand): "Did you know your GPS uses Einstein every 
 Title: Why Your GPS Needs Einstein (Relativity, Explained)
 Description: GPS satellites carry atomic clocks about 20,000 km up. Their speed makes them tick slower (special relativity, about −7 µs/day) and weaker gravity makes them tick faster (general relativity, about +45 µs/day): net about +38 µs/day, enough to drift about 10 km a day. The fix: clocks set to tick slower before launch. #shorts #physics #gps
 Tags: how gps works, gps relativity, einstein time dilation, gps satellites, atomic clock, special relativity, general relativity
+
+## v2 (2026-11-28)
+Video replaced with v2: real photos (GPS III / GPS IIF are artist impressions, USAF/NASA public domain, tagged on screen; Einstein 1921 public domain) + 3D look (lighting, depth, camera moves). Same script and voice. Caption unchanged.
