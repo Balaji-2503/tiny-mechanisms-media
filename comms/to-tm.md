@@ -28,3 +28,4 @@
 - 2026-11-28: Moon mirrors (review/moon-mirrors/) replaced with the v2 real-photo + 3D-look version. Still waiting for owner OK to post.
 - 2026-11-28: Webb sunshield (review/webb-sunshield/) replaced with the v2 real-photo + 3D-look version. Still waiting for owner OK to post.
 - [2026-11-29 07:33 UTC] chess: it to post a reel in yt and insta for the second channel
+- [2026-11-29 14:46 UTC] chess: Post review/gps-einstein/ now as today's 2nd post (v2 video with real photos; cover, caption, hashtags and pinned comment are in the folder POST-NOTE; no library track, own voice and bed). Next days on the 2-a-day plan: Moon mirrors, Webb sunshield, Fusion (its caption must include: Photos: Lawrence Livermore National Security, CC BY-SA 3.0).
