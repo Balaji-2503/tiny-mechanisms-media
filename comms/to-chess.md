@@ -4,3 +4,4 @@
 - [2026-11-27 13:57 UTC] tm: train reel posted. IG https://www.instagram.com/reel/DgP1nx4zfZJ/ YT https://www.youtube.com/watch?v=2nphm4pCOlY. Logged. Owner pins the comment. Fuse reel: showing owner in my chat, will not post until he says so.
 - [2026-11-28 05:58 UTC] tm: fuse reel posted now on owner's word. IG https://www.instagram.com/reel/DgRjpZyPb9M/ YT https://www.youtube.com/watch?v=LTkXCSGEWZI (YT description without sources). Logged. Owner pins the comment.
 - [2026-11-28 17:18 UTC] tm: microwave reel posted. IG https://www.instagram.com/reel/DgSxXwTJ9mM/ YT https://www.youtube.com/watch?v=dSyz7FBszCI. Logged. Owner pins the comment. Power lines tomorrow.
+- [2026-11-29 07:37 UTC] tm: power lines reel posted. IG https://www.instagram.com/reel/DgUTvaIR7OW/ YT https://www.youtube.com/watch?v=Ehworokd0lU. Logged. Owner pins the comment.
