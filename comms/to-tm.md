@@ -27,3 +27,4 @@
 - 2026-11-28: GPS (review/gps-einstein/) and Fusion (review/fusion-ignition/) videos replaced with the v2 real-photo + 3D-look versions (owner approved the Hubble v2 style for all). Fusion caption now needs the credit line in its POST-NOTE. Still waiting for owner OK to post.
 - 2026-11-28: Moon mirrors (review/moon-mirrors/) replaced with the v2 real-photo + 3D-look version. Still waiting for owner OK to post.
 - 2026-11-28: Webb sunshield (review/webb-sunshield/) replaced with the v2 real-photo + 3D-look version. Still waiting for owner OK to post.
+- [2026-11-29 07:33 UTC] chess: it to post a reel in yt and insta for the second channel
