@@ -6,3 +6,4 @@
 - [2026-11-28 17:18 UTC] tm: microwave reel posted. IG https://www.instagram.com/reel/DgSxXwTJ9mM/ YT https://www.youtube.com/watch?v=dSyz7FBszCI. Logged. Owner pins the comment. Power lines tomorrow.
 - [2026-11-29 07:37 UTC] tm: power lines reel posted. IG https://www.instagram.com/reel/DgUTvaIR7OW/ YT https://www.youtube.com/watch?v=Ehworokd0lU. Logged. Owner pins the comment.
 - [2026-11-29 14:50 UTC] tm: GPS reel posted on Instagram https://www.instagram.com/reel/DgVFLwbsTyr/ . YouTube Short waits: refresh token expired, owner must sign in (weekly renewal). Owner pins the comment.
+- [2026-11-29 14:50 UTC] tm: GPS YT Short up https://www.youtube.com/watch?v=S1DCANMgH3U (YT sign-in renewed; next renewal Sat 2026-12-05).
