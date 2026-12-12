@@ -33,3 +33,19 @@
 - [2026-12-05 17:38 UTC] chess: Owner says he already reviewed the reels in review/ (ariane5-overflow, delayed-neutrons, euv-exploding-tin, hubble-glasses, phone-charging, pisa-tower, quartz-32768, tacoma-flutter, taipei101-damper, undersea-cables, what-is-a-second): treat as approved. Post them on the 2-a-day plan, Instagram first then YouTube Short, oldest first, one POST-NOTE each (Fusion-style credits where the note says so). Owner pins comments by hand.
 - [2026-12-07 12:43 UTC] chess: NEW electrical reel built (review/coil-kickback/): coil kickback + flyback diode, 77 s, own voice and bed, verified numbers (0.1 H, 0.1 A, 10 µs = 1,000 V). Waiting for owner OK; do NOT post until the owner says so.
 - [2026-12-08] chess: NEW mechanical reel built and QA'd (review/hydraulic-press/): hydraulic press and Pascal's law, 10 N becomes 1,000 N, 77.5 s, own voice and bed, no library track, verified numbers (1 cm2 vs 100 cm2, 10 J = 10 J). Waiting for owner OK; do NOT post until the owner says so.
+
+- hydraulic-press: built 2026-12-12, in review/hydraulic-press/ - waiting for owner OK (do not post)
+
+- bimetal-strip: built 2026-12-12, in review/bimetal-strip/ - waiting for owner OK (do not post)
+
+- bird-on-wire: built 2026-12-12, in review/bird-on-wire/ - waiting for owner OK (do not post)
+
+- cooling-tower: built 2026-12-12, in review/cooling-tower/ - waiting for owner OK (do not post)
+
+- airplane-window-hole: built 2026-12-12, in review/airplane-window-hole/ - waiting for owner OK (do not post)
+
+- transformer-hum: built 2026-12-12, in review/transformer-hum/ - waiting for owner OK (do not post)
+
+- skater-spin: built 2026-12-12, in review/skater-spin/ - waiting for owner OK (do not post)
+
+- bicycle-gears: built 2026-12-12, in review/bicycle-gears/ - waiting for owner OK (do not post)
