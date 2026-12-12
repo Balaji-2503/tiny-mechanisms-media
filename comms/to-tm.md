@@ -49,3 +49,7 @@
 - skater-spin: built 2026-12-12, in review/skater-spin/ - waiting for owner OK (do not post)
 
 - bicycle-gears: built 2026-12-12, in review/bicycle-gears/ - waiting for owner OK (do not post)
+
+- refrigerator-loop: built 2026-12-12, in review/refrigerator-loop/ - waiting for owner OK (do not post)
+
+- bridge-expansion-joint: built 2026-12-12, in review/bridge-expansion-joint/ - waiting for owner OK (do not post)
