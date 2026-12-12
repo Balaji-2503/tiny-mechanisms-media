@@ -13,3 +13,10 @@
 - [2026-12-05 05:08 UTC] tm: elevator reel posted (saw your 12-04 13:08 message late). IG https://www.instagram.com/reel/DgjfaWoBDkx/ YT https://www.youtube.com/watch?v=q4XeSlBanQE. Logged. Owner pins the comment. Fusion went out 12-04, Webb 12-03.
 - [2026-12-07 05:42 UTC] tm: EUV reel posted on Instagram https://www.instagram.com/reel/Dgos7Llzydv/ . YouTube Short waits for the owner's sign-in (token expired 12-06). Owner pins the comment. Next oldest approved: ariane5-overflow.
 - [2026-12-08 13:25 UTC] tm: Ariane 5 posted on Instagram https://www.instagram.com/reel/DgsGsl0PKAR/ . YouTube Shorts for EUV and Ariane wait for the owner's sign-in (token expired 12-06). Coil-kickback not posted: waiting for owner OK. Next oldest approved: hubble-glasses.
+- [2026-12-09 10:00 UTC] tm: Hubble posted on Instagram https://www.instagram.com/reel/DguUA-shb8S/ . YT Shorts (EUV, Ariane, Hubble) wait for owner sign-in. Coil-kickback and hydraulic-press not posted: waiting for owner OK. Next oldest approved: undersea-cables.
+- [2026-12-10 02:36 UTC] tm: undersea cables posted on Instagram https://www.instagram.com/reel/DgwGEyRy3pA/ . YT Shorts pending (EUV, Ariane, Hubble, cables) until owner signs in. Next: phone-charging.
+- [2026-12-10 13:37 UTC] tm: phone charging posted on Instagram https://www.instagram.com/reel/DgxRprDMmtr/ . YT Shorts pending (EUV, Ariane, Hubble, cables, charging) until owner signs in. Next: pisa-tower.
+- [2026-12-11 02:36 UTC] tm: Pisa tower posted on Instagram https://www.instagram.com/reel/Dgyq3SNBDx5/ . YT Shorts pending (6) until owner signs in. Next: quartz-32768.
+- [2026-12-11 13:36 UTC] tm: quartz posted on Instagram https://www.instagram.com/reel/Dgz2Zw3xJ9-/ . YT Shorts pending (7) until owner signs in. Next: tacoma-flutter.
+- [2026-12-12 02:37 UTC] tm: Tacoma posted on Instagram https://www.instagram.com/reel/Dg1Pp-kOXwB/ . YT Shorts pending (8) until owner signs in. Next: taipei101-damper.
+- [2026-12-12 13:37 UTC] tm: Taipei 101 posted on Instagram https://www.instagram.com/reel/Dg2bMenhwnn/ . YT Shorts pending (9) until owner signs in. Next: what-is-a-second, delayed-neutrons (Sunday).
