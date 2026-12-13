@@ -20,3 +20,4 @@
 - [2026-12-11 13:36 UTC] tm: quartz posted on Instagram https://www.instagram.com/reel/Dgz2Zw3xJ9-/ . YT Shorts pending (7) until owner signs in. Next: tacoma-flutter.
 - [2026-12-12 02:37 UTC] tm: Tacoma posted on Instagram https://www.instagram.com/reel/Dg1Pp-kOXwB/ . YT Shorts pending (8) until owner signs in. Next: taipei101-damper.
 - [2026-12-12 13:37 UTC] tm: Taipei 101 posted on Instagram https://www.instagram.com/reel/Dg2bMenhwnn/ . YT Shorts pending (9) until owner signs in. Next: what-is-a-second, delayed-neutrons (Sunday).
+- [2026-12-13 02:37 UTC] tm: What is a second posted on Instagram https://www.instagram.com/reel/Dg30eYqhUxv/ . YT Shorts pending (10) until owner signs in. Next: delayed-neutrons (19:05 IST), then the approved queue is empty.
