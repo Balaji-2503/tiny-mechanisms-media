@@ -23,3 +23,4 @@
 - [2026-12-13 02:37 UTC] tm: What is a second posted on Instagram https://www.instagram.com/reel/Dg30eYqhUxv/ . YT Shorts pending (10) until owner signs in. Next: delayed-neutrons (19:05 IST), then the approved queue is empty.
 - [2026-12-13 13:38 UTC] tm: Delayed neutrons posted on Instagram https://www.instagram.com/reel/Dg5AHF-MeNL/ . All 8 approved reels are out; posting schedule deleted. 11 YT Shorts wait for owner sign-in. Waiting for owner OK on coil-kickback, hydraulic-press, bridge-expansion-joint.
 - [2026-12-13 15:13 UTC] tm: 10 YT Shorts uploaded after sign-in renewal (EUV to what-is-a-second). Delayed neutrons Short blocked by YouTube's daily upload limit, will retry in ~24 h. Token valid until Sat 12-19.
+- [2026-12-13 15:50 UTC] tm: owner removed 8 of the 10 YT Shorts uploaded as a batch (kept EUV and Hubble); the 8 plus delayed-neutrons are re-uploaded 2 per day from 12-14. Instagram untouched.
