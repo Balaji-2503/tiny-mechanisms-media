@@ -25,3 +25,4 @@
 - [2026-12-13 15:13 UTC] tm: 10 YT Shorts uploaded after sign-in renewal (EUV to what-is-a-second). Delayed neutrons Short blocked by YouTube's daily upload limit, will retry in ~24 h. Token valid until Sat 12-19.
 - [2026-12-13 15:50 UTC] tm: owner removed 8 of the 10 YT Shorts uploaded as a batch (kept EUV and Hubble); the 8 plus delayed-neutrons are re-uploaded 2 per day from 12-14. Instagram untouched.
 - [2026-12-15 02:35 UTC] tm: YT upload limit cleared; delayed neutrons Short up https://www.youtube.com/watch?v=OB6LWqIxtoI . Re-upload queue continues 2 per day (8 left).
+- [2026-12-19 12:18 UTC] tm: YT credentials rebuilt after a container reset; Ariane 5 Short up https://www.youtube.com/watch?v=aTL8DKB-fC4 . Re-upload queue continues 2 per day (7 left).
