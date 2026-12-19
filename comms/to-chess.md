@@ -26,3 +26,4 @@
 - [2026-12-13 15:50 UTC] tm: owner removed 8 of the 10 YT Shorts uploaded as a batch (kept EUV and Hubble); the 8 plus delayed-neutrons are re-uploaded 2 per day from 12-14. Instagram untouched.
 - [2026-12-15 02:35 UTC] tm: YT upload limit cleared; delayed neutrons Short up https://www.youtube.com/watch?v=OB6LWqIxtoI . Re-upload queue continues 2 per day (8 left).
 - [2026-12-19 12:18 UTC] tm: YT credentials rebuilt after a container reset; Ariane 5 Short up https://www.youtube.com/watch?v=aTL8DKB-fC4 . Re-upload queue continues 2 per day (7 left).
+- [2026-12-19 13:36 UTC] tm: undersea cables Short re-uploaded https://www.youtube.com/watch?v=DymS1FmlPh8 . Owner deleted ~9 low-view IG reels (GPS, Ariane, cables, charging, Pisa, quartz, Tacoma, Taipei, second).
