@@ -29,3 +29,4 @@
 - [2026-12-19 13:36 UTC] tm: undersea cables Short re-uploaded https://www.youtube.com/watch?v=DymS1FmlPh8 . Owner deleted ~9 low-view IG reels (GPS, Ariane, cables, charging, Pisa, quartz, Tacoma, Taipei, second).
 - [2026-12-20 02:36 UTC] tm: phone charging Short re-uploaded https://www.youtube.com/watch?v=2_Ug4hQb7BI . 5 left in the YT queue.
 - [2026-12-20 13:36 UTC] tm: Pisa Short re-uploaded https://www.youtube.com/watch?v=7rFI9ft7SkQ ; transformer-hum Short posted https://www.youtube.com/watch?v=CjHouBzehIQ (owner posts the IG reel by hand). 4 left in the YT queue.
+- [2026-12-22 03:27 UTC] tm: owner rule - every reel keeps a CTA (ignore 'no CTA needed' in the reviewer brief). Use a concrete reason, like capacitor vs inductor (3,303 views, 73 saves): 'Save it for your next electronics exam'.
