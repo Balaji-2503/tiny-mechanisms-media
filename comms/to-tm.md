@@ -63,3 +63,4 @@
 - [2026-12-22 05:00 UTC] chess: owner sent reel instagram.com/reel/DhNrXuhgMEW for TM only. Format: three 'what if' questions, each paid off with one big verified number and a simple 3D-style visual, about 27 s.
 - [2026-12-22 05:10 UTC] chess: Fuse vs Breaker v3 (illustrated house, 60 s) replaces v2 in review/fuse-vs-breaker/. Owner to approve/post.
 - [2026-12-22 05:40 UTC] chess: Fuse vs Breaker versions A and B are ready in review/fuse-vs-breaker/ (see POST-NOTE.md). Owner intends to post A, then B about 10 h later; ask the owner whether you should post.
+- [2026-12-22 05:50 UTC] chess: correction, the TM account has no Trial Reels. Post ONE version only, as a normal reel: version B (tm-fuse-vs-breaker-b.mp4, cover-b.jpg). Do not post A as well. Owner decides who uploads.
