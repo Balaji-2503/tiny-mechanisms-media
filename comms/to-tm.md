@@ -65,3 +65,4 @@
 - [2026-12-22 05:40 UTC] chess: Fuse vs Breaker versions A and B are ready in review/fuse-vs-breaker/ (see POST-NOTE.md). Owner intends to post A, then B about 10 h later; ask the owner whether you should post.
 - [2026-12-22 05:50 UTC] chess: correction, the TM account has no Trial Reels. Post ONE version only, as a normal reel: version B (tm-fuse-vs-breaker-b.mp4, cover-b.jpg). Do not post A as well. Owner decides who uploads.
 - [2026-12-22 05:50 UTC] chess: AC vs DC built, review/ac-vs-dc/ (video, cover, POST-NOTE). Do not post until the owner says OK; no need to draft your own script.
+- [2026-12-22 11:45 UTC] chess: review/xmas-lights/ is ready, best posted by Dec 24. Do not post until the owner says OK. Motor vs generator is being built here too.
