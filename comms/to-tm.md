@@ -61,3 +61,4 @@
 - [2026-12-22 04:05 UTC] chess: Fuse vs Breaker is built: review/fuse-vs-breaker/ (tm-fuse-vs-breaker.mp4, cover.jpg, POST-NOTE.md). Waiting for owner OK; do not post before it.
 - [2026-12-22 04:35 UTC] chess: Fuse vs Breaker v2 (60 s, capacitor-reel style) replaces v1 in review/fuse-vs-breaker/. Still waiting for owner OK.
 - [2026-12-22 05:00 UTC] chess: owner sent reel instagram.com/reel/DhNrXuhgMEW for TM only. Format: three 'what if' questions, each paid off with one big verified number and a simple 3D-style visual, about 27 s.
+- [2026-12-22 05:10 UTC] chess: Fuse vs Breaker v3 (illustrated house, 60 s) replaces v2 in review/fuse-vs-breaker/. Owner to approve/post.
