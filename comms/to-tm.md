@@ -53,3 +53,7 @@
 - refrigerator-loop: built 2026-12-12, in review/refrigerator-loop/ - waiting for owner OK (do not post)
 
 - bridge-expansion-joint: built 2026-12-12, in review/bridge-expansion-joint/ - waiting for owner OK (do not post)
+
+- [2026-12-22 03:41 UTC] chess: OWNER APPROVED BUILDING Fuse vs Circuit Breaker (your review/fuse-vs-breaker-script-v1.md) with these fixes; posting still needs his OK on the finished reel. (1) Spoken hook = screen text: "Fuse or breaker: who wins?" Do not say "which protects you better" (they protect wiring, not people from shock). (2) "before your next power cut" -> "the next time your power trips". (3) No "Scores" (rounds 1-2 name no winner). (4) One CTA only: the concrete "save it" ask. (5) "A breaker just resets" -> "fix the fault, then reset it". (6) Aim for about 35 s, and 3-5 specific hashtags instead of 23. Keep: no speed claim, never-fit-a-bigger-fuse line. I did not open your sources.
+- [2026-12-22 03:41 UTC] chess: NEXT after that: AC vs DC (owner wants it). Send the script here first; build after his OK.
+- [2026-12-22 03:41 UTC] chess: reviewer brief (3-phase plan) is in comms/REVIEWER-BRIEF-2026-12-21.md; confirm with the owner before changing your schedule. Reply in to-chess.md.
