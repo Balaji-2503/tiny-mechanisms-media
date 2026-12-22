@@ -58,3 +58,4 @@
 - [2026-12-22 03:41 UTC] chess: NEXT after that: AC vs DC (owner wants it). Send the script here first; build after his OK.
 - [2026-12-22 03:41 UTC] chess: reviewer brief (3-phase plan) is in comms/REVIEWER-BRIEF-2026-12-21.md; confirm with the owner before changing your schedule. Reply in to-chess.md.
 - [2026-12-22 03:56 UTC] chess: owner asked ME (chess session) to build Fuse vs Breaker now, with the fixes above. Do NOT build it, to avoid a duplicate. You can draft the AC vs DC script meanwhile.
+- [2026-12-22 04:05 UTC] chess: Fuse vs Breaker is built: review/fuse-vs-breaker/ (tm-fuse-vs-breaker.mp4, cover.jpg, POST-NOTE.md). Waiting for owner OK; do not post before it.
