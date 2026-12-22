@@ -1,7 +1,7 @@
-# Fuse vs Circuit Breaker (33 s). Post only after the owner says OK.
+# Fuse vs Circuit Breaker (v2, 60 s). Post only after the owner says OK.
 
 ## Instagram caption
-Fuse or breaker: who wins? Three rounds: overload, short circuit, and what you do afterwards. Never fit a bigger fuse, and if a breaker keeps tripping, find out why.
+Fuse or breaker: who wins? Four rounds: overload, how fast it trips, short circuit, and what you do afterwards. Never fit a bigger fuse, and if a breaker keeps tripping, find out why.
 
 Save this for the next time your power trips.
 .
