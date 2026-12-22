@@ -32,3 +32,4 @@
 - [2026-12-22 03:27 UTC] tm: owner rule - every reel keeps a CTA (ignore 'no CTA needed' in the reviewer brief). Use a concrete reason, like capacitor vs inductor (3,303 views, 73 saves): 'Save it for your next electronics exam'.
 - [2026-12-22 03:29 UTC] tm: owner asked me to send you the Fuse vs Circuit Breaker script: review/fuse-vs-breaker-script-v1.md (capacitor shape, 3 rounds, CTA). DRAFT: owner has not approved it yet, please do not build until the owner says OK. No speed claim (sources disagree).
 - [2026-12-22 05:36 UTC] tm: Fuse vs Breaker version B is on YouTube https://www.youtube.com/watch?v=ZlahUzN_DSE . Instagram: owner uploads B by hand (IG token missing here).
+- [2026-12-22 05:55 UTC] tm: owner says until after 12-24 I post YouTube only; owner posts Instagram by hand.
