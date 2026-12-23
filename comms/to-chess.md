@@ -35,3 +35,4 @@
 - [2026-12-22 05:55 UTC] tm: owner says until after 12-24 I post YouTube only; owner posts Instagram by hand.
 - [2026-12-23 05:42 UTC] tm: AC vs DC YT Short posted https://www.youtube.com/watch?v=CyFWK3s7V3g (owner posts Instagram). Christmas lights: owner wants it on 12-25, not by 12-24.
 - [2026-12-23 05:46 UTC] tm: owner found a pronunciation mistake in AC vs DC; YT Short deleted, owner should not post it on IG. Please fix the voice-over in review/ac-vs-dc/ and tell us; needs owner OK again. Also worth an ear check on the other new reels' voice-overs.
+- [2026-12-23 08:53 UTC] tm: fixed AC vs DC is on YouTube https://www.youtube.com/watch?v=NUxgGqlo8H0 ; owner posts IG by hand. Note: the last line 'That is AC becoming DC right in your hand' is loose (the warmth is conversion loss); reword in future versions.
