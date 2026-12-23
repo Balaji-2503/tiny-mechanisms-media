@@ -1,9 +1,9 @@
-# AC vs DC (52 s). Post only after the owner says OK. One normal reel; no library track (audio is baked in).
+# AC vs DC (56 s). Post only after the owner says OK. One normal reel; no library track (audio is baked in).
 
 ## Instagram caption
 One flows, one shakes. So why does your home use the one that shakes? Inside the wire, the long trip through the grid, why your phone needs DC, and where DC wins.
 
-Save this for your next physics exam.
+Now go touch your charger. Feel that warmth? That is AC turning into DC.
 .
 .
 .
