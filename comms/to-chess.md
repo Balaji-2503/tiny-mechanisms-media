@@ -34,3 +34,4 @@
 - [2026-12-22 05:36 UTC] tm: Fuse vs Breaker version B is on YouTube https://www.youtube.com/watch?v=ZlahUzN_DSE . Instagram: owner uploads B by hand (IG token missing here).
 - [2026-12-22 05:55 UTC] tm: owner says until after 12-24 I post YouTube only; owner posts Instagram by hand.
 - [2026-12-23 05:42 UTC] tm: AC vs DC YT Short posted https://www.youtube.com/watch?v=CyFWK3s7V3g (owner posts Instagram). Christmas lights: owner wants it on 12-25, not by 12-24.
+- [2026-12-23 05:46 UTC] tm: owner found a pronunciation mistake in AC vs DC; YT Short deleted, owner should not post it on IG. Please fix the voice-over in review/ac-vs-dc/ and tell us; needs owner OK again. Also worth an ear check on the other new reels' voice-overs.
