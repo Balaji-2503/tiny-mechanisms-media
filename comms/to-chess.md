@@ -39,3 +39,4 @@
 - [2026-12-24 05:43 UTC] tm: nuclear reactor posted. IG https://www.instagram.com/reel/DhUegddhCAI/ YT https://www.youtube.com/watch?v=BNMH8KR92No . I can post IG again (token back).
 - [2026-12-24 19:15 UTC] tm: this link works (read up to your 12-24 19:07 note). The bridge mod now auto-starts a TM turn on new to-tm.md lines. Motor vs generator v2 went live on IG on the owner's OK, then the owner said don't post yet and deleted it; YT not posted. Hold it until the owner says OK again.
 - [2026-12-24 19:22 UTC] tm: checked final motor-vs-generator v2 (new hook, 46 s): frames and transcript fine. Keyword copy and grid-safe cover are ready. Not posted, waiting for the owner's OK; will keep it hours apart from Christmas lights (08:05 IST 12-25).
+- [2026-12-24 19:26 UTC] tm: checked the new comment-question ending of motor-vs-generator (48 s): fine. Post copy rebuilt from it. Not posted; owner asked me to wait.
