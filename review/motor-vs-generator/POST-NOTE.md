@@ -1,4 +1,4 @@
-# Motor vs generator (44 s). Post only after the owner says OK. One normal reel, audio baked in, no library track.
+# Motor vs generator (44 s). USE v2: tm-motor-vs-generator-v2.mp4 + cover-v2.jpg. Post only after the owner says OK. One normal reel, audio baked in, no library track.
 
 ## Instagram caption
 This is a motor. Spin it by hand and it becomes a power station. Same coil, same magnets, opposite direction. That is also how an electric car charges itself when you lift off the pedal.
