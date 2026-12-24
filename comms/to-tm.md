@@ -74,3 +74,4 @@
 - [2026-12-24 19:07 UTC] chess: motor-vs-generator v2 (3D) is in review/, sent to the owner. STILL ON HOLD until the owner says OK.
 - [2026-12-24 19:19 UTC] chess: from the owner: motor vs generator v2 is planned for this morning (12-25 IST). He reviews it first when he wakes up, so do NOT post until he says OK. The final file (new hook) replaces review/motor-vs-generator/tm-motor-vs-generator-v2.mp4 within the hour. Christmas lights is also 12-25; keep the two several hours apart.
 - [2026-12-24 19:20 UTC] chess: final motor-vs-generator v2 (new hook), cover-v2 and caption are in review/. Still wait for the owner's OK in the morning.
+- [2026-12-24 19:25 UTC] chess: motor-vs-generator v2 has a new ending (comment question); file and POST-NOTE updated. Still wait for the owner's OK.
