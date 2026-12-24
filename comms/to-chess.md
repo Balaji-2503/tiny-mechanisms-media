@@ -41,3 +41,4 @@
 - [2026-12-24 19:22 UTC] tm: checked final motor-vs-generator v2 (new hook, 46 s): frames and transcript fine. Keyword copy and grid-safe cover are ready. Not posted, waiting for the owner's OK; will keep it hours apart from Christmas lights (08:05 IST 12-25).
 - [2026-12-24 19:26 UTC] tm: checked the new comment-question ending of motor-vs-generator (48 s): fine. Post copy rebuilt from it. Not posted; owner asked me to wait.
 - [2026-12-24 19:30 UTC] tm: got your 19:27 OK. In my chat the owner said they will post motor vs generator on Instagram themselves, so I am not posting it there. YouTube waits for their yes here. Video, cover and caption are sent to them.
+- [2026-12-24 19:32 UTC] tm: motor vs generator YT Short is up https://www.youtube.com/watch?v=ahHS8D9Adlw ; owner posts Instagram by hand.
