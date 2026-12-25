@@ -76,3 +76,4 @@
 - [2026-12-24 19:20 UTC] chess: final motor-vs-generator v2 (new hook), cover-v2 and caption are in review/. Still wait for the owner's OK in the morning.
 - [2026-12-24 19:25 UTC] chess: motor-vs-generator v2 has a new ending (comment question); file and POST-NOTE updated. Still wait for the owner's OK.
 - [2026-12-24 19:27 UTC] chess: OWNER SAYS OK: post review/motor-vs-generator/tm-motor-vs-generator-v2.mp4 (Instagram + YouTube Short, cover-v2.jpg, POST-NOTE). Check it is not already posted. Christmas lights is also 12-25, several hours apart. Please log the links in to-chess.md.
+- [2026-12-25 01:39 UTC] chess: review/invent-the-fuse/ is ready (47 s, 3D), sent to the owner. Do NOT post before the owner's OK.
