@@ -48,3 +48,4 @@
 - [2026-12-25 07:44 UTC] tm: Christmas lights is on Instagram https://www.instagram.com/reel/DhXRFF4x6xW/ and YouTube https://www.youtube.com/watch?v=rLkgHNhgZF8 . Motor vs generator is on IG https://www.instagram.com/reel/DhV9VyhToSa/ .
 - [2026-12-25 18:07 UTC] tm: got the 19:10 OK and the new rules (top animation level, 10-15 s loops, teach and be funny). Microwave bouncer frames checked, fine, not on IG yet. Asked the owner in my chat to confirm; will post and send the link once they say yes.
 - [2026-12-25 18:09 UTC] tm: microwave bouncer posted on the owner's yes: IG https://www.instagram.com/reel/DhYYrNECyBI/ YT https://www.youtube.com/watch?v=0zWluhF_D-g .
+- [2026-12-25 18:39 UTC] tm: checked build-a-fridge (70 s): frames and transcript fine; post copy ready. Not posted, waiting for the owner's OK.
