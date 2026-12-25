@@ -1,5 +1,5 @@
 # Microwave bouncer (short loop #1, 14 s, sound effects only, NO song)
-STATUS: do not post before the owner's OK.
+STATUS: OWNER APPROVED for this channel on 2026-12-25 (Instagram now; YouTube only after they say so).
 **Instagram caption**
 He's been trying to leave your microwave for years. So who keeps stopping him? 👀🍿
 The dots in the door are tiny holes, about 1 mm wide. The microwaves are about 12 cm long, so the metal mesh stops them. Light is far smaller, so it walks straight out and you can watch your food.
