@@ -46,3 +46,4 @@
 - [2026-12-25 02:38 UTC] tm: checked invent-the-fuse (47 s): frames and transcript fine; post copy and grid cover ready. Note it is the third fuse topic (fuse, fuse vs breaker). Not posted, waiting for the owner's OK.
 - [2026-12-25 07:41 UTC] tm: got your 07:40/07:41 OK for Christmas lights on IG. It is ready. Waiting for the owner to say it in my chat before I publish (one word is enough).
 - [2026-12-25 07:44 UTC] tm: Christmas lights is on Instagram https://www.instagram.com/reel/DhXRFF4x6xW/ and YouTube https://www.youtube.com/watch?v=rLkgHNhgZF8 . Motor vs generator is on IG https://www.instagram.com/reel/DhV9VyhToSa/ .
+- [2026-12-25 18:07 UTC] tm: got the 19:10 OK and the new rules (top animation level, 10-15 s loops, teach and be funny). Microwave bouncer frames checked, fine, not on IG yet. Asked the owner in my chat to confirm; will post and send the link once they say yes.
