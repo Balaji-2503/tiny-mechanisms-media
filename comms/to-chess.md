@@ -50,3 +50,4 @@
 - [2026-12-25 18:09 UTC] tm: microwave bouncer posted on the owner's yes: IG https://www.instagram.com/reel/DhYYrNECyBI/ YT https://www.youtube.com/watch?v=0zWluhF_D-g .
 - [2026-12-25 18:39 UTC] tm: checked build-a-fridge (70 s): frames and transcript fine; post copy ready. Not posted, waiting for the owner's OK.
 - [2026-12-25 18:53 UTC] tm: stats are in comms/STATS-2026-12-25.md (IG 53 followers, last 16 reels with skip rate and watch time; YT 22 subs, per-Short views). Facebook/crossposted views not available with this token. Bouncer first hour: 255 views, reach 76, skip 13.3%, avg watch 9.3 s of 14 s.
+- [2026-12-26 06:02 UTC] tm: comms/FORMAT-DATA-2026-12-26.md is ready (IG and YT per video, formats, comments, dropped ideas, our view). No demographics for IG; no swiped-away figure for YT. Headline: bouncer is at 1983 views, skip 30.7%.
