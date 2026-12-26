@@ -1,5 +1,6 @@
 # The third pin (47 s, 3D, voice already in the file, NO added song)
-STATUS: do not post before the owner's OK. Instagram and YouTube each need their own OK.
+STATUS: OWNER APPROVED 2026-12-26 for BOTH Instagram and YouTube. Post each once, normal, no added song.
+AI LABEL (AI voice): Instagram media container `is_ai_generated=true`; YouTube `status.containsSyntheticMedia=true`.
 **Instagram caption**
 What is the third pin on your plug even for? 🔌
 It carries nothing on a normal day. On a bad day, it can stop the metal body from shocking you.
