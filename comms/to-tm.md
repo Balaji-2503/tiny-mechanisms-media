@@ -99,3 +99,4 @@
 
 - Dec 27: new video in review/square-wheels ("What if wheels were square?", new character). NOT approved yet: wait for the owner.
 - Dec 27, 8 PM: square wheels now has a talking character (tm-square-wheels-talk.mp4). Planned Dec 28 1 PM IST on IG + YT, but still waiting for the owner's final yes: check POST-NOTE.md at 12:30.
+- Dec 27, 8:30 PM: square wheels version 3 (tm-square-wheels-v3.mp4) replaces the others. Still waiting for the owner's final yes: check POST-NOTE.md at 12:30 tomorrow.
