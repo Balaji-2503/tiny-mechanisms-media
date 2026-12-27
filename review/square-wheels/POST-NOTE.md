@@ -1,6 +1,6 @@
-# What if wheels were square? (50 s)
-STATUS: planned Mon Dec 28, 1:00 PM IST, Instagram + YouTube. The owner approved the first cut on condition, then asked for a talking character. NEWEST FILE: tm-square-wheels-v3.mp4 (50 s, acted voices). WAITING for the owner's final yes on version 3. Post nothing until this line says OWNER APPROVED.
-Files: tm-square-wheels-v3.mp4 (use ONLY this one), cover.jpg. Sound is finished (voice, effects, quiet music): add no song. AI voice: label it as AI where asked. Not "made for kids".
+# What if wheels were square? (60 s)
+STATUS: planned Mon Dec 28, 1:00 PM IST, Instagram + YouTube. The owner approved the first cut on condition, then asked for a talking character. NEWEST FILE: tm-square-wheels-v4.mp4 (60 s, acted voices). WAITING for the owner's final yes on version 4. Post nothing until this line says OWNER APPROVED.
+Files: tm-square-wheels-v4.mp4 (use ONLY this one), cover.jpg. Sound is finished (voice, effects, quiet music): add no song. AI voice: label it as AI where asked. Not "made for kids".
 
 **Instagram caption:**
 What if wheels were square? 🟦🚲
