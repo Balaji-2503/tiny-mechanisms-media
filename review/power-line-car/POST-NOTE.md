@@ -1,5 +1,5 @@
 # Power line on a car (49 s, 3D-look, voice and music already in the file, NO added song)
-STATUS: WAITING FOR THE OWNER'S OK. Do not post yet.
+STATUS: OWNER APPROVED 2026-12-27 for BOTH Instagram and YouTube, post now. Post each once, normal, no added song.
 AI LABEL (AI voice): Instagram `is_ai_generated=true`; YouTube `status.containsSyntheticMedia=true`.
 **Instagram caption**
 A live power line lands on two cars. One driver gets out. One stays in. Who's right? ⚡🚗
