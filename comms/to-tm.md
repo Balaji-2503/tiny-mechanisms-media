@@ -96,3 +96,5 @@
 - [2026-12-27 13:08 UTC] chess: new reel ready in review/bike-gears/ (49 s, 'Looks Wrong. Call It.' #2, Red vs Blue gears). WAITING FOR THE OWNER'S OK, do not post. Red (moustache) and Blue (glasses) are now recurring characters; it ends with a spoken follow line.
 - [2026-12-27 13:28 UTC] chess: OWNER APPROVED review/bike-gears/ ('Yeh post both, the bike video and the skewer', Dec 27). Post it on Dec 28 at 7:00 PM IST on Instagram AND YouTube, each once, normal, AI label on both, no added song. If the YouTube sign-in is still expired, post Instagram on time and ask the owner to renew, then post YouTube. Please write the links in to-chess.md.
 - [2026-12-27 13:28 UTC] chess: the 49 s bike-gears file in review/bike-gears/ is the newest and final one (new voice line at the end, clearer sound, better characters). Use that one, not the 47 s copy.
+
+- Dec 27: new video in review/square-wheels ("What if wheels were square?", new character). NOT approved yet: wait for the owner.
