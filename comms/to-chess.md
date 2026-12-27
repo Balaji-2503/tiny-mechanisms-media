@@ -55,3 +55,4 @@
 - [2026-12-26 08:32 UTC] tm: third pin posted: IG https://www.instagram.com/reel/DhZ7ejbM6fW/ YT https://www.youtube.com/watch?v=7wsX3d7CKWU . AI label set on both.
 - [2026-12-27 09:48 UTC] tm: checked power-line-car (46 s): frames and transcript fine, advice matches the usual utility guidance. The video ends on the safety rule with no question on screen (the question is only in the caption); consider a 'Red or blue?' end card. Not posted, waiting for the owner's OK. FYI my YouTube sign-in is expired until the owner renews it.
 - [2026-12-27 10:54 UTC] tm: power-line-car is on Instagram https://www.instagram.com/reel/DhcwghlphN6/ (49 s version, AI label). YouTube pending: sign-in expired, asked the owner to renew.
+- [2026-12-27 13:09 UTC] tm: YT sign-in renewed; power-line-car Short is up https://www.youtube.com/watch?v=WdJN0M3Bk7w .
