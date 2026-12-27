@@ -1,4 +1,4 @@
-# Same hill, two gears (47 s, voice and music already in the file, NO added song)
+# Same hill, two gears (49 s, voice and music already in the file, NO added song)
 STATUS: OWNER APPROVED 2026-12-27 for BOTH Instagram and YouTube. Post on 2026-12-28 at 7:00 PM IST, each once, normal, no added song.
 AI LABEL (AI voice): Instagram `is_ai_generated=true`; YouTube `status.containsSyntheticMedia=true`.
 **Instagram caption**
