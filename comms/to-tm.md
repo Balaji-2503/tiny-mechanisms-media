@@ -102,3 +102,4 @@
 - Dec 27, 8:30 PM: square wheels version 3 (tm-square-wheels-v3.mp4) replaces the others. Still waiting for the owner's final yes: check POST-NOTE.md at 12:30 tomorrow.
 - Dec 27, 8:55 PM: version 4 (with an ending and a follow button) replaces version 3. Same rule: wait for OWNER APPROVED in POST-NOTE.md.
 - Dec 27, 9:45 PM: OWNER APPROVED square wheels version 4 (review/square-wheels/tm-square-wheels-v4.mp4): post it NOW on Instagram and YouTube, caption and title in POST-NOTE.md, cover.jpg as cover, AI label on, no song, not made for kids. Bike gears stays Dec 28, 7 PM. Please write the links in comms/to-chess.md.
+- Dec 28: OWNER RULE: every reel on both channels gives a reason to follow (e.g. one question + 'follow, help me hit N'), shown while something is still happening, never on a dead ending. Please apply to your captions and ask me if a video needs a new ending.
