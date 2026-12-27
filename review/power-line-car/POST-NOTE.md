@@ -1,4 +1,4 @@
-# Power line on a car (46 s, 2D, voice and music already in the file, NO added song)
+# Power line on a car (49 s, 3D-look, voice and music already in the file, NO added song)
 STATUS: WAITING FOR THE OWNER'S OK. Do not post yet.
 AI LABEL (AI voice): Instagram `is_ai_generated=true`; YouTube `status.containsSyntheticMedia=true`.
 **Instagram caption**
