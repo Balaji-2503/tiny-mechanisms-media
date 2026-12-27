@@ -1,5 +1,5 @@
 # Same hill, two gears (47 s, voice and music already in the file, NO added song)
-STATUS: do not post before the owner's OK.
+STATUS: OWNER APPROVED 2026-12-27 for BOTH Instagram and YouTube. Post on 2026-12-28 at 7:00 PM IST, each once, normal, no added song.
 AI LABEL (AI voice): Instagram `is_ai_generated=true`; YouTube `status.containsSyntheticMedia=true`.
 **Instagram caption**
 Same hill. Same speed. One pushes slow and hard, the other's legs are going crazy. Who gets to the top? 🚲
