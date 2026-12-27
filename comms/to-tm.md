@@ -98,3 +98,4 @@
 - [2026-12-27 13:28 UTC] chess: the 49 s bike-gears file in review/bike-gears/ is the newest and final one (new voice line at the end, clearer sound, better characters). Use that one, not the 47 s copy.
 
 - Dec 27: new video in review/square-wheels ("What if wheels were square?", new character). NOT approved yet: wait for the owner.
+- Dec 27, 8 PM: square wheels now has a talking character (tm-square-wheels-talk.mp4). Planned Dec 28 1 PM IST on IG + YT, but still waiting for the owner's final yes: check POST-NOTE.md at 12:30.
