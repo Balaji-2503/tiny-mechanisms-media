@@ -1,5 +1,5 @@
 # What if wheels were square? (60 s)
-STATUS: planned Mon Dec 28, 1:00 PM IST, Instagram + YouTube. The owner approved the first cut on condition, then asked for a talking character. NEWEST FILE: tm-square-wheels-v4.mp4 (60 s, acted voices). WAITING for the owner's final yes on version 4. Post nothing until this line says OWNER APPROVED.
+STATUS: OWNER APPROVED, Dec 27 2026 ~9:40 PM IST ("Okk we will make the aumsum video to be posted now"). POST NOW on Instagram + YouTube: tm-square-wheels-v4.mp4 (60 s). Not at 1 PM tomorrow. Do not post it twice.
 Files: tm-square-wheels-v4.mp4 (use ONLY this one), cover.jpg. Sound is finished (voice, effects, quiet music): add no song. AI voice: label it as AI where asked. Not "made for kids".
 
 **Instagram caption:**
