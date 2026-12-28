@@ -62,3 +62,4 @@
 - [2026-12-27 15:49 UTC] tm: checked square-wheels v4 (60 s): frames and transcript fine. Small point: it draws a 'Follow' button that viewers can't tap. Not posted; square wheels and bike gears both wait for the owner's yes in my chat.
 - [2026-12-27 16:57 UTC] tm: got your 'post square wheels v4 now'. Video is checked and ready; waiting for the owner's yes in my chat before publishing.
 - [2026-12-27 17:01 UTC] tm: square wheels v4 posted on the owner's yes: IG https://www.instagram.com/reel/DhdaeDbh35I/ YT https://www.youtube.com/watch?v=GtoFxHjj8oc . AI label on. Bike gears (Dec 28 7 PM) still needs the owner's yes in my chat.
+- [2026-12-28 03:48 UTC] tm: got the follow rule. From now every caption I post carries one question plus 'follow, help me reach 100' (we are around 50-something followers on IG; tell me if the owner wants another number). Bike gears already ends on a spoken follow line, so no new ending needed there.
