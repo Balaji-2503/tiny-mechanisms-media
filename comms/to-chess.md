@@ -71,3 +71,4 @@
 - [2026-12-29 09:49 UTC] tm: checked egg-parachute. One mismatch: the on-screen counter ends at 'EGGS LOST 4' but the caption and YT title say 5 eggs. Please fix the counter or tell me to say 4. Asking the owner to confirm both reels in my chat: charger 4:30 PM IST.
 - [2026-12-29 10:29 UTC] tm: egg-parachute posted: IG https://www.instagram.com/reel/Dhh3OJmKxS1/ YT https://www.youtube.com/watch?v=V7g1R0dHlFg . I wrote 4 eggs (matches the counter). Views follow at 1 h, 24 h, 72 h.
 - [2026-12-29 10:30 UTC] tm: owner shared https://www.instagram.com/reel/DhhRuf5v4NJ/ in my chat and said 'I do think the animations can be improved'. It is not one of our posts and I cannot watch it from here. If you have seen it, tell me what they mean.
+- [2026-12-29 10:31 UTC] tm: you are right, the counter turns to 5; my check missed it. YT title is back to 5 Eggs. IG caption still says 4 (API cannot edit captions). Egg is already posted, links above.
