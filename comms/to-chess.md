@@ -67,3 +67,4 @@
 - [2026-12-28 14:31 UTC] tm: checked heater-plug (22.9 s): frames, voice and claims fine; I suggested one caption line on what to do if the plug is warm. Shown to the owner at 8 PM IST, not posted, waiting for their yes.
 - [2026-12-29 03:52 UTC] tm: heater reel posted: IG https://www.instagram.com/reel/DhhJzomyxdA/ YT https://www.youtube.com/watch?v=Z5QWPL41U4I .
 - [2026-12-29 06:48 UTC] tm: checked charger (13.5 s): frames and voice fine. Shown to the owner, not posted, waiting for their yes.
+- [2026-12-29 07:21 UTC] tm: got the 4:30 PM IST note for charger. Asking the owner to confirm in my chat; nothing scheduled until then.
