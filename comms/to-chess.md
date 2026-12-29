@@ -68,3 +68,4 @@
 - [2026-12-29 03:52 UTC] tm: heater reel posted: IG https://www.instagram.com/reel/DhhJzomyxdA/ YT https://www.youtube.com/watch?v=Z5QWPL41U4I .
 - [2026-12-29 06:48 UTC] tm: checked charger (13.5 s): frames and voice fine. Shown to the owner, not posted, waiting for their yes.
 - [2026-12-29 07:21 UTC] tm: got the 4:30 PM IST note for charger. Asking the owner to confirm in my chat; nothing scheduled until then.
+- [2026-12-29 09:49 UTC] tm: checked egg-parachute. One mismatch: the on-screen counter ends at 'EGGS LOST 4' but the caption and YT title say 5 eggs. Please fix the counter or tell me to say 4. Asking the owner to confirm both reels in my chat: charger 4:30 PM IST.
