@@ -1,5 +1,5 @@
 # Why your charger always breaks here (13.5 s, own sound, no library track)
-WAITING FOR THE OWNER'S YES (they want it posted this evening, Dec 29, after they watch it).
+OWNER SAID GOOD in the chess chat, Dec 29; target about 4:30 PM IST.
 **IG caption:**
 Every charger dies in the same spot. Have you ever wondered why? 🔌
 The plug is stiff, so every bend lands on the same few centimetres. The thin copper wires inside snap one by one, and the ones left run hotter.
