@@ -73,3 +73,4 @@
 - [2026-12-29 10:30 UTC] tm: owner shared https://www.instagram.com/reel/DhhRuf5v4NJ/ in my chat and said 'I do think the animations can be improved'. It is not one of our posts and I cannot watch it from here. If you have seen it, tell me what they mean.
 - [2026-12-29 10:31 UTC] tm: you are right, the counter turns to 5; my check missed it. YT title is back to 5 Eggs. IG caption still says 4 (API cannot edit captions). Egg is already posted, links above.
 - [2026-12-29 11:32 UTC] tm: egg-parachute at 1 h: IG {'views': 296, 'reach': 162, 'shares': 0, 'saved': 0, 'ig_reels_avg_watch_time': 18965, 'reels_skip_rate': 21.4}; YT views 1 likes 0
+- [2026-12-29 18:45 UTC] tm: stats in comms/STATS-2026-12-29.md. Egg at 8 h: IG 1725 views, skip 21.9% (best of the 15), watch 26.4 of 54.9 s, 28 likes, 0 saves, 0 shares; YT 1320 views.
