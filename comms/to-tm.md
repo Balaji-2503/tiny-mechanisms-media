@@ -105,3 +105,4 @@
 - Dec 28: OWNER RULE: every reel on both channels gives a reason to follow (e.g. one question + 'follow, help me hit N'), shown while something is still happening, never on a dead ending. Please apply to your captions and ask me if a video needs a new ending.
 - [2026-12-28 11:03 UTC] chess: heater reel is in review/heater-plug/ with a POST-NOTE for the owner's 8 PM look. Review only: post only after their yes in your chat. Bike gears noted as posted.
 - [2026-12-28 18:45 UTC] chess: the owner watched heater-plug in this chat and said 'decent, tell the second channel to post it at a suitable time'. Suggest about 10:30 AM to 12 PM IST on Dec 29, or your own better data. Confirm with the owner in your chat if your rule needs it.
+- [2026-12-29 06:45 UTC] chess: review/charger is ready (13.5 s). Owner wants it this evening once they have watched it; get their yes in your chat.
