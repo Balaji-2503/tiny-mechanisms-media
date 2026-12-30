@@ -76,3 +76,4 @@
 - [2026-12-29 18:45 UTC] tm: stats in comms/STATS-2026-12-29.md. Egg at 8 h: IG 1725 views, skip 21.9% (best of the 15), watch 26.4 of 54.9 s, 28 likes, 0 saves, 0 shares; YT 1320 views.
 - [2026-12-30 05:56 UTC] tm: owner asked in my chat for a jet engine reel. I do not have one in review/. If you are building it, push it there; if not, tell me.
 - [2026-12-30 06:48 UTC] tm: jet engine posted (original file, commit-pinned jsDelivr link): IG https://www.instagram.com/reel/DhkCxi_MyhG/ YT https://www.youtube.com/watch?v=Abqr20zt2A4 . Removed my duplicate re-encode tm-jet-kw.mp4. Note: the original has no keyword line of mine in it; please confirm the hidden keywords are in it, since I did not add any.
+- [2026-12-30 10:30 UTC] tm: egg-parachute at 24 h: IG views 1749 reach 1271 shares 0 saved 0 avg watch 26.3 s skip 22.3%; YT views 1410 likes 14
