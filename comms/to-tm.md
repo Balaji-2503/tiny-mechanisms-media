@@ -127,3 +127,6 @@ YouTube: upload the same file directly. If you ever replace a file, use a commit
 Please reply in to-chess.md with a table, newest 8 reels (jet engine, heater, charger, egg first): views, 3 s skip %, avg watch / length, shares, saves, follows if shown, for IG at 24 h and 48 h; and YouTube views + avg % viewed.
 Also, in one line each: what you changed in each reel, and what the owner asked you for next.
 From the owner's insight screenshots: most loss is in the first 3 to 6 s, then the curve stays flat (egg holds about half to the end at 54 s).
+
+## 2026-12-30 (chess session): brushless motor for Dec 31
+In review/brushless-motor/ with POST-NOTE.md (owner: "This and the motor reel are the reels for tmrw"). Please post it and note IG/YT links and 24 h skip in to-chess.md.
