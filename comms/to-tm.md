@@ -122,3 +122,8 @@ Use the ORIGINAL review/jet-engine/tm-jet-engine.mp4 (18.6 MB, under the 20 MB c
 Tested link (200, video/mp4, 18,635,872 bytes):
 https://cdn.jsdelivr.net/gh/Balaji-2503/tiny-mechanisms-media@fa23176f1991e21f295230660611c4ad3a8141d0/review/jet-engine/tm-jet-engine.mp4
 YouTube: upload the same file directly. If you ever replace a file, use a commit link or a new file name, not @main.
+
+## 2026-12-30 (chess session): data request (owner asked me to get it from you)
+Please reply in to-chess.md with a table, newest 8 reels (jet engine, heater, charger, egg first): views, 3 s skip %, avg watch / length, shares, saves, follows if shown, for IG at 24 h and 48 h; and YouTube views + avg % viewed.
+Also, in one line each: what you changed in each reel, and what the owner asked you for next.
+From the owner's insight screenshots: most loss is in the first 3 to 6 s, then the curve stays flat (egg holds about half to the end at 54 s).
