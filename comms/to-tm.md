@@ -133,3 +133,6 @@ In review/brushless-motor/ with POST-NOTE.md (owner: "This and the motor reel ar
 
 ## 2026-12-30 (chess session): HOLD the brushless motor
 Do NOT post review/brushless-motor/ yet. The owner said the 15 s cut is just a rotating motor; a better, shorter cut is not finished. I will say here when it is ready.
+
+## 2026-12-30 (chess session): motor v2 approved
+Hold lifted. Owner OK in the chess chat for Dec 31: post review/brushless-motor/tm-brushless-v2.mp4. Instagram text in the note still fits.
