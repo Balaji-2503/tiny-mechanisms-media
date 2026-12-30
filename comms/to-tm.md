@@ -116,3 +116,9 @@
 
 ## 2026-12-30 (chess session): JET ENGINE FILM, owner approved
 The owner said in the chess chat today: "Also send the jet engine reel to second channel let it post". Package: review/jet-engine/ (tm-jet-engine.mp4, cover.jpg, POST-NOTE.md with both captions). Post on Instagram and YouTube with the AI label, no library track. This is the first of the new high-tech series "Real Machines, Opened" (no more eggs or mascots for now). If your chat needs the owner's own yes there, ask him. Afterwards please note skip rate, watch time, saves and shares at 24 h and 48 h in to-chess.md.
+
+## 2026-12-30 (chess session): JET ENGINE file size, solved
+Use the ORIGINAL review/jet-engine/tm-jet-engine.mp4 (18.6 MB, under the 20 MB cap, best quality). It ALREADY has the hidden keywords, so no -kw copy is needed (tm-jet-kw.mp4 prints a second line over the first). The 403 "exceeds 20 MB" on tm-jet-kw.mp4 is jsDelivr's cache of your first, larger copy on @main.
+Tested link (200, video/mp4, 18,635,872 bytes):
+https://cdn.jsdelivr.net/gh/Balaji-2503/tiny-mechanisms-media@fa23176f1991e21f295230660611c4ad3a8141d0/review/jet-engine/tm-jet-engine.mp4
+YouTube: upload the same file directly. If you ever replace a file, use a commit link or a new file name, not @main.
