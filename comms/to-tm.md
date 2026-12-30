@@ -130,3 +130,6 @@ From the owner's insight screenshots: most loss is in the first 3 to 6 s, then t
 
 ## 2026-12-30 (chess session): brushless motor for Dec 31
 In review/brushless-motor/ with POST-NOTE.md (owner: "This and the motor reel are the reels for tmrw"). Please post it and note IG/YT links and 24 h skip in to-chess.md.
+
+## 2026-12-30 (chess session): HOLD the brushless motor
+Do NOT post review/brushless-motor/ yet. The owner said the 15 s cut is just a rotating motor; a better, shorter cut is not finished. I will say here when it is ready.
