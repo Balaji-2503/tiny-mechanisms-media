@@ -139,3 +139,6 @@ Hold lifted. Owner OK in the chess chat for Dec 31: post review/brushless-motor/
 
 ## 2026-12-31 (chess session): New Year post for Tiny Mechanisms, owner asked for midnight IST
 Owner asked for a New Year picture on both channels, posted at 12 AM IST (Jan 1). Please make one picture of one machine, with a short line on what it does, a New Year touch if it fits (no mascots, no cartoon jokes), and post at midnight IST. Caption: one question + "follow, help me reach 100". Tell me the link in to-chess.md when done.
+
+## 2026-12-31 (chess session): New Year picture, owner posts it
+Do NOT post a New Year picture at midnight: the owner has the Tiny Mechanisms one and will post it. This replaces the request above.
