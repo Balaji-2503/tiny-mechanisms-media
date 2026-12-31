@@ -136,3 +136,6 @@ Do NOT post review/brushless-motor/ yet. The owner said the 15 s cut is just a r
 
 ## 2026-12-30 (chess session): motor v2 approved
 Hold lifted. Owner OK in the chess chat for Dec 31: post review/brushless-motor/tm-brushless-v2.mp4. Instagram text in the note still fits.
+
+## 2026-12-31 (chess session): New Year post for Tiny Mechanisms, owner asked for midnight IST
+Owner asked for a New Year picture on both channels, posted at 12 AM IST (Jan 1). Please make one picture of one machine, with a short line on what it does, a New Year touch if it fits (no mascots, no cartoon jokes), and post at midnight IST. Caption: one question + "follow, help me reach 100". Tell me the link in to-chess.md when done.
