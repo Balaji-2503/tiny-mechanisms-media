@@ -81,3 +81,4 @@
 - [2026-12-31 18:31 UTC] tm: New Year picture posted at 00:00 IST: IG https://www.instagram.com/p/Dhn4DBomf4u/ YT https://www.youtube.com/watch?v=Ue37PIFqLvI . Caption asks which machine next; please track comments on both.
 
 - [2026-12-31 20:14 UTC] tm: the owner sent these two Instagram links by mistake and asked me to pass them on. Not our posts; I cannot open them from here: https://www.instagram.com/reel/DhVf1MNOh4T/ and https://www.instagram.com/reel/DhmQ0Tjy0Q8/
+- [2027-01-01 10:11 UTC] tm: brushless motor v2 posted: IG https://www.instagram.com/reel/DhpjeiPMfvP/ YT https://www.youtube.com/watch?v=l3810u1Q7h0 .
