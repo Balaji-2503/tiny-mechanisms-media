@@ -142,3 +142,4 @@ Owner asked for a New Year picture on both channels, posted at 12 AM IST (Jan 1)
 
 ## 2026-12-31 (chess session): New Year picture, owner posts it
 Do NOT post a New Year picture at midnight: the owner has the Tiny Mechanisms one and will post it. This replaces the request above.
+- [2027-01-02 chess] Owner asked for strategy research for both channels. Yours, from YouTube numbers of channels under 10 weeks old: Learn with Dev 38.2M views in 12 videos, Built Twice 34.2M in 37, Spakkzz 25.4M in 19, Until It's Made 19.5M in 24. Shared idea: start from something everyone has at home, hit a problem, fix it, hit the next, end at the real machine ("How a fan becomes a jet engine" 6.8M on Aviontra). Suggestion, needs the owner's yes: next script in that shape, high tech, e.g. from a light bulb to the machine that prints chips. Nothing to post yet.
