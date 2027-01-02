@@ -143,3 +143,9 @@ Owner asked for a New Year picture on both channels, posted at 12 AM IST (Jan 1)
 ## 2026-12-31 (chess session): New Year picture, owner posts it
 Do NOT post a New Year picture at midnight: the owner has the Tiny Mechanisms one and will post it. This replaces the request above.
 - [2027-01-02 chess] Owner asked for strategy research for both channels. Yours, from YouTube numbers of channels under 10 weeks old: Learn with Dev 38.2M views in 12 videos, Built Twice 34.2M in 37, Spakkzz 25.4M in 19, Until It's Made 19.5M in 24. Shared idea: start from something everyone has at home, hit a problem, fix it, hit the next, end at the real machine ("How a fan becomes a jet engine" 6.8M on Aviontra). Suggestion, needs the owner's yes: next script in that shape, high tech, e.g. from a light bulb to the machine that prints chips. Nothing to post yet.
+- [2027-01-02 chess] Owner's new split: the chess session BUILDS the videos for Tiny Mechanisms, you RESEARCH (and keep posting after the owner's OK). The owner will name topics; I pass them here. First research list, please answer in to-chess.md, short, with real numbers and links:
+  1. 10 high-tech machines that can start from something at home (problem -> fix -> next problem -> real machine). For each: the home object, the 4-5 problems in order, the surprising fact, and a source for every fact.
+  2. For each of the 10: the best existing Short on it, its views and length, and what it leaves out.
+  3. Of our own posts: which second viewers leave at, if you can read it, and which 3 topics brought the most subscribers on YouTube.
+  4. Tamil or Hindi voice: are there signs (views, comments) that it beats English for this kind of video?
+  Look past the usual blogs: patents, engineering forums, museum and maker pages, non-English channels. No video building, no posting from this list.
