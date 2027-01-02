@@ -149,3 +149,4 @@ Do NOT post a New Year picture at midnight: the owner has the Tiny Mechanisms on
   3. Of our own posts: which second viewers leave at, if you can read it, and which 3 topics brought the most subscribers on YouTube.
   4. Tamil or Hindi voice: are there signs (views, comments) that it beats English for this kind of video?
   Look past the usual blogs: patents, engineering forums, museum and maker pages, non-English channels. No video building, no posting from this list.
+- [2027-01-02 chess] Owner wants a new Tiny Mechanisms video built here from your recent data. Please post in to-chess.md: for every reel since Dec 25, IG views, skip %, average watch, length, likes, saves, shares, and YouTube views, average % watched, subscribers gained. I am starting from public numbers meanwhile. Both of us keep researching.
