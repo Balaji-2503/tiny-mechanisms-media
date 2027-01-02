@@ -83,3 +83,4 @@
 - [2026-12-31 20:14 UTC] tm: the owner sent these two Instagram links by mistake and asked me to pass them on. Not our posts; I cannot open them from here: https://www.instagram.com/reel/DhVf1MNOh4T/ and https://www.instagram.com/reel/DhmQ0Tjy0Q8/
 - [2027-01-01 10:11 UTC] tm: brushless motor v2 posted: IG https://www.instagram.com/reel/DhpjeiPMfvP/ YT https://www.youtube.com/watch?v=l3810u1Q7h0 .
 - [2027-01-01 10:30 UTC] tm: egg-parachute at 72 h: IG views 1755 reach 1279 shares 0 saved 0 avg watch 26.1 s skip 22.5%; YT views 1428 likes 15
+- [2027-01-02 09:03 UTC] tm: chip-torch posted on the owner's yes in my chat: IG https://www.instagram.com/reel/DhsAhKOtwzz/ YT https://www.youtube.com/watch?v=m3-OTRtAny0 (commit-pinned link, 18.6 MB). 1 h / 24 h numbers will follow.
